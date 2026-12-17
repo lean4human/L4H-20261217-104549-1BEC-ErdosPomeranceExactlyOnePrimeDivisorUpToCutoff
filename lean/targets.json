@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-104549-1BEC-ErdosPomeranceExactlyOnePrimeDivisorUpToCutoff",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "241e67c9e08f45b1932dacf9e7cbb27a72aa7e90ae401aac3c63c2dccd034608",
+      "source": {
+        "revision": "458cc340a50e33be1f2fdf949a4adaff5f12c359",
+        "path": "README.md",
+        "sha256": "f5f55e596616db40c94ea56c19080a50ebf54815e69e9bd3b98c7b56c1c7a511",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6, printed page 160 (PDF page 14), second sentence of the paragraph beginning “Is it true that for a large enough c”. It extends the prime range down to one.",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed the question in their 1980 paper. It follows their question about primes strictly above half the cutoff."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist positive integers $C$ and $n_0$ with $n_0\\geq 2$ such that, for every integer $n\\geq n_0$ and every positive integer $m$, the interval $(m,m+Cn]$ contains a natural number $a$ divisible by exactly one prime $p\\in[1,n]$?",
+          "title": "Exactly one prime divisor up to a cutoff in every sufficiently long interval",
+          "value": "The frozen proposition lets a proof or disproof answer whether one uniform linear interval length guarantees a witness with exactly one prime divisor up to the cutoff."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $C$ 和 $n_0$，满足 $n_0\\geq 2$，使得对每个整数 $n\\geq n_0$ 和每个正整数 $m$，区间 $(m,m+Cn]$ 都含有一个自然数 $a$，恰有一个素数 $p\\in[1,n]$ 整除 $a$？",
+          "title": "充分长区间中恰有一个不超过给定上界的素因子的整数",
+          "value": "固定命题可由证明或否证回答原问。它询问是否存在统一的线性长度界，使每个相应区间都含有恰由一个不超过给定上界的素数整除的整数。"
+        }
+      }
+    }
+  }
 }
